@@ -1,0 +1,14 @@
+Stopwatch: native C++ workload, no console I/O inside measured code
+mode threads iterations mean_ms checksum
+mutex      2 1000 0.212 157980
+semaphore  2 1000 0.278 157980
+barrier    2 1000 9.872 157980
+spinlock   2 1000 0.116 157980
+spinwait   2 1000 0.093 157980
+monitor    2 1000 0.147 157980
+mutex      4 1000 1.938 318442
+semaphore  4 1000 0.533 318442
+barrier    4 1000 32.861 318442
+spinlock   4 1000 0.697 318442
+spinwait   4 1000 0.362 318442
+monitor    4 1000 0.586 318442

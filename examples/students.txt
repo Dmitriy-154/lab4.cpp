@@ -1,0 +1,11 @@
+10
+"Ivanov Ivan Ivanovich" 3 4
+"Petrova Anna Sergeevna" 2 5
+"Sidorov Pavel Olegovich" 4 3
+"Smirnova Maria Andreevna" 1 6
+"Volkov Oleg Petrovich" 5 7
+"Orlova Elena Igorevna" 3 2
+"Popov Alexey Romanovich" 6 0
+"Fedorova Olga Pavlovna" 4 5
+"Kuznetsov Dmitry Sergeevich" 2 3
+"Morozov Maxim Alexandrovich" 3 3
